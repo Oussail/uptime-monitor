@@ -14,8 +14,6 @@ sites:
     url: https://shortinstant.com
   - name: Payzbug
     url: https://payz.shortinstant.com
-  - name: Teams
-    url: https://teams.shortinstant.com
   - name: MS Teams
     url: https://msteams.shortinstant.com
 
