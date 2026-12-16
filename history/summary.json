@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1557,
-    "timeDay": 1557,
-    "timeWeek": 1557,
-    "timeMonth": 1557,
-    "timeYear": 1557,
+    "time": 1580,
+    "timeDay": 1580,
+    "timeWeek": 1580,
+    "timeMonth": 1580,
+    "timeYear": 1580,
     "dailyMinutesDown": {}
   },
   {
@@ -23,18 +23,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/unlockknowledge.com.ico",
     "slug": "unlock-knowledge",
     "status": "down",
-    "uptime": "3.51%",
-    "uptimeDay": "3.51%",
-    "uptimeWeek": "3.51%",
-    "uptimeMonth": "3.51%",
-    "uptimeYear": "3.51%",
-    "time": 665,
-    "timeDay": 665,
-    "timeWeek": 665,
-    "timeMonth": 665,
-    "timeYear": 665,
+    "uptime": "2.38%",
+    "uptimeDay": "2.38%",
+    "uptimeWeek": "2.38%",
+    "uptimeMonth": "2.38%",
+    "uptimeYear": "2.38%",
+    "time": 602,
+    "timeDay": 602,
+    "timeWeek": 602,
+    "timeMonth": 602,
+    "timeYear": 602,
     "dailyMinutesDown": {
-      "2026-12-16": 6
+      "2026-12-16": 10
     }
   },
   {
@@ -48,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 766,
-    "timeDay": 766,
-    "timeWeek": 766,
-    "timeMonth": 766,
-    "timeYear": 766,
+    "time": 720,
+    "timeDay": 720,
+    "timeWeek": 720,
+    "timeMonth": 720,
+    "timeYear": 720,
     "dailyMinutesDown": {}
   },
   {
@@ -66,32 +66,12 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1685,
-    "timeDay": 1685,
-    "timeWeek": 1685,
-    "timeMonth": 1685,
-    "timeYear": 1685,
+    "time": 1660,
+    "timeDay": 1660,
+    "timeWeek": 1660,
+    "timeMonth": 1660,
+    "timeYear": 1660,
     "dailyMinutesDown": {}
-  },
-  {
-    "name": "Teams",
-    "url": "https://teams.shortinstant.com",
-    "icon": "https://icons.duckduckgo.com/ip3/teams.shortinstant.com.ico",
-    "slug": "teams",
-    "status": "down",
-    "uptime": "33.60%",
-    "uptimeDay": "33.60%",
-    "uptimeWeek": "33.60%",
-    "uptimeMonth": "33.60%",
-    "uptimeYear": "33.60%",
-    "time": 502,
-    "timeDay": 502,
-    "timeWeek": 502,
-    "timeMonth": 502,
-    "timeYear": 502,
-    "dailyMinutesDown": {
-      "2026-12-16": 4
-    }
   },
   {
     "name": "MS Teams",
@@ -104,11 +84,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1136,
-    "timeDay": 1136,
-    "timeWeek": 1136,
-    "timeMonth": 1136,
-    "timeYear": 1136,
+    "time": 1112,
+    "timeDay": 1112,
+    "timeWeek": 1112,
+    "timeMonth": 1112,
+    "timeYear": 1112,
     "dailyMinutesDown": {}
   }
 ]
