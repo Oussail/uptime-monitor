@@ -4,20 +4,21 @@
     "url": "https://vizit.ma",
     "icon": "https://icons.duckduckgo.com/ip3/vizit.ma.ico",
     "slug": "vizit",
-    "status": "up",
-    "uptime": "97.36%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "97.36%",
-    "uptimeMonth": "97.36%",
-    "uptimeYear": "97.36%",
-    "time": 1892,
-    "timeDay": 1920,
-    "timeWeek": 1892,
-    "timeMonth": 1892,
-    "timeYear": 1892,
+    "status": "down",
+    "uptime": "97.55%",
+    "uptimeDay": "98.63%",
+    "uptimeWeek": "97.55%",
+    "uptimeMonth": "97.55%",
+    "uptimeYear": "97.55%",
+    "time": 2014,
+    "timeDay": 3238,
+    "timeWeek": 2014,
+    "timeMonth": 2014,
+    "timeYear": 2014,
     "dailyMinutesDown": {
       "2026-12-19": 92,
-      "2026-12-18": 90
+      "2026-12-18": 90,
+      "2026-12-22": 20
     }
   },
   {
@@ -25,21 +26,22 @@
     "url": "https://unlockknowledge.com",
     "icon": "https://icons.duckduckgo.com/ip3/unlockknowledge.com.ico",
     "slug": "unlock-knowledge",
-    "status": "up",
-    "uptime": "89.05%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "89.05%",
-    "uptimeMonth": "89.05%",
-    "uptimeYear": "89.05%",
+    "status": "down",
+    "uptime": "90.66%",
+    "uptimeDay": "98.97%",
+    "uptimeWeek": "90.66%",
+    "uptimeMonth": "90.66%",
+    "uptimeYear": "90.66%",
     "time": 1324,
-    "timeDay": 1066,
+    "timeDay": 0,
     "timeWeek": 1324,
     "timeMonth": 1324,
     "timeYear": 1324,
     "dailyMinutesDown": {
       "2026-12-16": 577,
       "2026-12-19": 92,
-      "2026-12-18": 85
+      "2026-12-18": 85,
+      "2026-12-22": 15
     }
   },
   {
@@ -47,20 +49,21 @@
     "url": "https://shortinstant.com",
     "icon": "https://icons.duckduckgo.com/ip3/shortinstant.com.ico",
     "slug": "dokploy-short-instant",
-    "status": "up",
-    "uptime": "97.49%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "97.49%",
-    "uptimeMonth": "97.49%",
-    "uptimeYear": "97.49%",
+    "status": "down",
+    "uptime": "97.78%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "97.78%",
+    "uptimeMonth": "97.78%",
+    "uptimeYear": "97.78%",
     "time": 733,
-    "timeDay": 707,
+    "timeDay": 0,
     "timeWeek": 733,
     "timeMonth": 733,
     "timeYear": 733,
     "dailyMinutesDown": {
       "2026-12-19": 92,
-      "2026-12-18": 80
+      "2026-12-18": 80,
+      "2026-12-22": 10
     }
   },
   {
@@ -68,20 +71,21 @@
     "url": "https://payz.shortinstant.com",
     "icon": "https://icons.duckduckgo.com/ip3/payz.shortinstant.com.ico",
     "slug": "payzbug",
-    "status": "up",
-    "uptime": "97.57%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "97.57%",
-    "uptimeMonth": "97.57%",
-    "uptimeYear": "97.57%",
+    "status": "down",
+    "uptime": "97.90%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "97.90%",
+    "uptimeMonth": "97.90%",
+    "uptimeYear": "97.90%",
     "time": 1705,
-    "timeDay": 1561,
+    "timeDay": 0,
     "timeWeek": 1705,
     "timeMonth": 1705,
     "timeYear": 1705,
     "dailyMinutesDown": {
       "2026-12-19": 92,
-      "2026-12-18": 75
+      "2026-12-18": 75,
+      "2026-12-22": 5
     }
   },
   {
@@ -89,20 +93,21 @@
     "url": "https://msteams.shortinstant.com",
     "icon": "https://icons.duckduckgo.com/ip3/msteams.shortinstant.com.ico",
     "slug": "ms-teams",
-    "status": "up",
-    "uptime": "83.85%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "83.85%",
-    "uptimeMonth": "83.85%",
-    "uptimeYear": "83.85%",
+    "status": "down",
+    "uptime": "86.48%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "86.48%",
+    "uptimeMonth": "86.48%",
+    "uptimeYear": "86.48%",
     "time": 1059,
-    "timeDay": 1171,
+    "timeDay": 0,
     "timeWeek": 1059,
     "timeMonth": 1059,
     "timeYear": 1059,
     "dailyMinutesDown": {
       "2026-12-19": 1042,
-      "2026-12-18": 71
+      "2026-12-18": 71,
+      "2026-12-22": 0
     }
   }
 ]
